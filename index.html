@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NPTEL Course Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="brand">NPTEL Course Catalog</div>
+      <div class="subtitle">Unified course runs with playlist matching</div>
+    </header>
+
+    <section class="controls">
+      <div class="search">
+        <input id="search" type="text" placeholder="Search course, instructor, domain" />
+      </div>
+      <div class="filters">
+        <select id="filter-discipline">
+          <option value="">All Disciplines</option>
+        </select>
+        <select id="filter-institute">
+          <option value="">All Institutes</option>
+        </select>
+        <select id="filter-availability">
+          <option value="">All Availability</option>
+          <option value="with">With Playlist</option>
+          <option value="without">Without Playlist</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="summary" id="summary"></section>
+
+    <main class="grid" id="results"></main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
